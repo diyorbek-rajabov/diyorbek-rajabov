@@ -48,6 +48,6 @@ Currently open to job and freelance opportunities.
 
 <p align="center">
   <a href="https://t.me/TELEGRAM_USERNAME"><img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" /></a>
-  <a href="https://instagram.com/INSTAGRAM_USERNAME"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
-  <a href="mailto:EMAIL@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+  <a href="https://instagram.com/rajabov_dev"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+  <a href="mailto:diyorbekkkrajabovv700@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 </p>
